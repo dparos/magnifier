@@ -1,4 +1,4 @@
-package com.example.magnifier.ui.theme
+package com.dparos.magnifier.ui.theme
 
 import android.app.Activity
 import android.os.Build

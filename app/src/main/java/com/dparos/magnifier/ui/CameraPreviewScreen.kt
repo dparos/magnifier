@@ -1,4 +1,4 @@
-package com.example.magnifier.ui
+package com.dparos.magnifier.ui
 
 import android.Manifest
 import android.content.pm.PackageManager

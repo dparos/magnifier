@@ -13,7 +13,7 @@ A minimal Android magnifier app built with Jetpack Compose and CameraX. It shows
 
 ```bash
 ./gradlew installDebug
-adb shell am start -n com.example.magnifier/.MainActivity
+adb shell am start -n com.dparos.magnifier/.MainActivity
 ```
 
 Or build a release APK with `./gradlew assembleRelease`.

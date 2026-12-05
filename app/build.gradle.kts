@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.magnifier"
+    namespace = "com.dparos.magnifier"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.magnifier"
+        applicationId = "com.dparos.magnifier"
         minSdk = 31
         targetSdk = 37
         versionCode = 1

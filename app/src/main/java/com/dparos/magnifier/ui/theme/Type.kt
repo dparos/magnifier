@@ -1,4 +1,4 @@
-package com.example.magnifier.ui.theme
+package com.dparos.magnifier.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
